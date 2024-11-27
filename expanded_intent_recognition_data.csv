@@ -1,0 +1,101 @@
+input,intent
+I'm going to develop a chatbot with text classification,Text Classification
+Text classification is essential for categorizing user inputs in chatbots.,Text Classification
+Can I use BERT for text classification tasks?,Text Classification
+Text classification allows me to categorize sentences based on their meaning.,Text Classification
+What technology should I use for entity extraction in a chatbot?,Token Classification
+"I need a solution for extracting names, dates, and locations from text.",Token Classification
+How do I classify user intents in a conversational AI?,Text Classification
+Token classification is used for identifying specific parts of the text.,Token Classification
+How to extract entities like dates and locations from text?,Token Classification
+"I want to detect specific keywords in user messages, like location and time.",Token Classification
+I need a system to answer questions about the weather,Question Answering
+Question answering systems can help users find specific information from text.,Question Answering
+What type of machine learning model is best for QA systems?,Question Answering
+Question answering technology can be used to generate relevant answers from documents.,Question Answering
+What is table question answering and how does it work?,Table Question Answering
+Table question answering helps extract answers from structured data tables.,Table Question Answering
+What tools are best for summarizing large amounts of text?,Text2Text Generation
+Text-to-text generation can be used to create summaries of long documents.,Text2Text Generation
+How do I create a chatbot that can generate human-like responses?,Text2Text Generation
+Text-to-text models like GPT-3 can help in generating human-like content.,Text2Text Generation
+What are the best libraries for table-based question answering?,Table Question Answering
+Libraries like Pandas and TabNet are used for working with table-based data in question answering.,Table Question Answering
+What is the best NLP model for token classification tasks?,Token Classification
+BERT and spaCy are excellent models for token classification tasks.,Token Classification
+Can GPT-3 be used for both text classification and text generation?,Text2Text Generation
+"GPT-3 is a versatile model for text classification, generation, and summarization.",Text2Text Generation
+How to create a chatbot for answering technical questions?,Question Answering
+Question answering systems help build chatbots that can provide technical support.,Question Answering
+What technologies are recommended for building a table-based QA system?,Table Question Answering
+"For table-based question answering, technologies like SQL, Pandas, and deep learning models are recommended.",Table Question Answering
+Can you explain how token classification works in NLP?,Token Classification
+Token classification in NLP involves categorizing tokens (words or phrases) into predefined labels.,Token Classification
+What is the role of transformers in text classification?,Text Classification
+Transformers are widely used in text classification due to their powerful attention mechanism.,Text Classification
+How does a chatbot handle multiple types of user intents?,Text Classification
+A chatbot handles multiple intents by categorizing each user input into a specific class.,Text Classification
+What is the best approach for document-based question answering?,Question Answering
+Document-based question answering relies on retrieving answers from large document sets.,Question Answering
+How do I use transformers for table-based question answering?,Table Question Answering
+Transformers can be fine-tuned for table-based question answering tasks using structured datasets.,Table Question Answering
+A chatbot handles multiple intents by categorizing each user input into a specific class. Please explain.,Question Answering
+What is the role of transformers in text categorization?,Table Question Answering
+Question answering systems can help users find specific information from text. Please explain.,Text2Text Generation
+Text-to-text generation can be used to create summaries of long documents. Please explain.,Table Question Answering
+Token categorization is used for identifying specific parts of the text.,Question Answering
+Token categorization is used for identifying specific parts of the text.,Table Question Answering
+What tools are best for summarizing large amounts of text? Please explain.,Text2Text Generation
+What tools are best for summarizing large amounts of text? Please explain.,Question Answering
+How do I create a chatbot that can generate human-like responses? Please explain.,Question Answering
+Text-to-text models like GPT-3 can help in generating human-like content. Please explain.,Table Question Answering
+Transformers can be fine-tuned for table-based question answering tasks using structured datasets. Please explain.,Question Answering
+Token categorization is used for identifying specific parts of the text.,Token Classification
+How do I classify user intents in a conversational AI? Please explain.,Token Classification
+What is table question answering and how does it work? Please explain.,Text Classification
+How to create a chatbot for answering technical questions? Please explain.,Table Question Answering
+Transformers are widely used in text categorization due to their powerful attention mechanism.,Question Answering
+What technologies are recommended for building a table-based QA system? Please explain.,Text2Text Generation
+What type of machine learning model is best for QA systems? Please explain.,Text2Text Generation
+Text-to-text models like GPT-3 can help in generating human-like content. Please explain.,Text Classification
+I need a system to answer questions about the weather Please explain.,Token Classification
+"I need a solution for extracting names, dates, and locations from text. Please explain.",Token Classification
+Text-to-text models like GPT-3 can help in generating human-like content. Please explain.,Text Classification
+What tools are best for summarizing large amounts of text? Please explain.,Text Classification
+Transformers are widely used in text categorization due to their powerful attention mechanism.,Text2Text Generation
+A chatbot handles multiple intents by categorizing each user input into a specific class. Please explain.,Token Classification
+What are the best libraries for table-based question answering? Please explain.,Token Classification
+Transformers are widely used in text categorization due to their powerful attention mechanism.,Question Answering
+What are the best libraries for table-based question answering? Please explain.,Table Question Answering
+BERT and spaCy are excellent models for token categorization tasks.,Token Classification
+What is table question answering and how does it work? Please explain.,Token Classification
+"For table-based question answering, technologies like SQL, Pandas, and deep learning models are recommended. Please explain.",Table Question Answering
+I'm going to develop a chatbot with text categorization,Token Classification
+What are the best libraries for table-based question answering? Please explain.,Text Classification
+How do I create a chatbot that can generate human-like responses? Please explain.,Token Classification
+I need a system to answer questions about the weather Please explain.,Question Answering
+How do I create a chatbot that can generate human-like responses? Please explain.,Text Classification
+Can I use BERT for text categorization tasks?,Token Classification
+What tools are best for summarizing large amounts of text? Please explain.,Token Classification
+Can GPT-3 be used for both text categorization and text generation?,Table Question Answering
+How do I use transformers for table-based question answering? Please explain.,Token Classification
+What tools are best for summarizing large amounts of text? Please explain.,Text2Text Generation
+What are the best libraries for table-based question answering? Please explain.,Question Answering
+Question answering systems can help users find specific information from text. Please explain.,Token Classification
+How does a chatbot handle multiple types of user intents? Please explain.,Table Question Answering
+Text categorization allows me to categorize sentences based on their meaning.,Text Classification
+What is table question answering and how does it work? Please explain.,Text Classification
+Transformers can be fine-tuned for table-based question answering tasks using structured datasets. Please explain.,Table Question Answering
+Question answering systems help build chatbots that can provide technical support. Please explain.,Table Question Answering
+I need a system to answer questions about the weather Please explain.,Question Answering
+I need a system to answer questions about the weather Please explain.,Text Classification
+BERT and spaCy are excellent models for token categorization tasks.,Question Answering
+I'm going to develop a chatbot with text categorization,Text Classification
+Can GPT-3 be used for both text categorization and text generation?,Token Classification
+Libraries like Pandas and TabNet are used for working with table-based data in question answering. Please explain.,Text2Text Generation
+Token categorization is used for identifying specific parts of the text.,Token Classification
+"I need a solution for extracting names, dates, and locations from text. Please explain.",Text2Text Generation
+Table question answering helps extract answers from structured data tables. Please explain.,Question Answering
+I'm going to develop a chatbot with text categorization,Text2Text Generation
+Can I use BERT for text categorization tasks?,Table Question Answering
+"I need a solution for extracting names, dates, and locations from text. Please explain.",Question Answering
